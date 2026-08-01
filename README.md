@@ -201,3 +201,8 @@ AWS Cloud & DevOps Internship Final Project.
 
 ---
 *Built for: AWS Cloud & DevOps Internship — Final Capstone Project*
+
+
+## 🚀 Live Demo
+- Frontend: https://student-management-system-navy-three.vercel.app
+- Backend API: https://student-management-system-5r6c.onrender.com
